@@ -1,0 +1,6 @@
+import AnimatedText from '../motion/AnimatedText.jsx'
+import { SectionLabel } from '../ui/index.jsx'
+const steps = [['Discover', 'The right questions first.', 'We get to know your business, your users, and what success looks like.'], ['Design', 'Clarity takes shape.', 'We translate the brief into intuitive journeys and a distinctive visual direction.'], ['Build', 'Ideas become real.', 'We engineer your product, connect the pieces, and test the details.'], ['Launch', 'Ready for what’s next.', 'We deploy with care, prepare your team, and plan for the next chapter.']]
+export default function ProcessSection() {
+  return <section className="process-home section container" aria-labelledby="process-title"><SectionLabel number="05">How we get there</SectionLabel><div className="section-heading-row" data-reveal><AnimatedText id="process-title">From first thought.<br />To real-world launch.</AnimatedText><p>A clear path. A shared vision.<br />No black boxes along the way.</p></div><div className="process-grid"><div className="process-track" aria-hidden="true"><div className="process-progress" /></div>{steps.map(([title, subtitle, description], i) => <article className="process-step" key={title} data-reveal><span className="process-number">0{i + 1}</span><h3>{title}<span>↗</span></h3><strong>{subtitle}</strong><p>{description}</p></article>)}</div></section>
+}

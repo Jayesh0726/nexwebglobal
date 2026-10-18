@@ -1,0 +1,32 @@
+/* Typography remains readable before JavaScript and when motion is disabled. */
+.motion-text-content{display:contents}
+.motion-word-mask{display:inline-block;overflow:clip;vertical-align:bottom;padding:.13em .075em;margin:-.13em -.075em}
+.motion-word,.motion-char{display:inline-block;transform-origin:50% 100%}
+.motion-text-content .motion-word-mask,.motion-text-content .motion-word,.motion-text-content .motion-char{color:inherit}
+.motion-word{white-space:nowrap}
+.motion-char{white-space:pre}
+
+/* Keep the original accent spans when a semantic heading gets visual masks. */
+.products-home .section-heading-row h2>.motion-text-content,.cta-main h2>.motion-text-content,.page-hero h1>.motion-text-content,.page-about-statement h2>.motion-text-content,.page-not-found h1>.motion-text-content{color:inherit}
+.products-home .section-heading-row h2>.motion-text-content>span:not(.motion-word-mask){color:#898989}
+.cta-main h2>.motion-text-content>span:not(.motion-word-mask){color:#ffb9a2}
+.page-hero h1>.motion-text-content>span:not(.motion-word-mask){color:var(--color-text-secondary)}
+.page-about-statement h2>.motion-text-content>span:not(.motion-word-mask){color:#85877e}
+
+@media(max-width:767px){
+  .technology-layout h2 .muted br{display:none}
+}
+
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .button{transition:background .25s,color .25s,transform .35s cubic-bezier(.2,.65,.3,1),box-shadow .35s}
+  .button:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0000000a}
+  .work-card .project-arrow svg,.page-project-open svg{transition:transform .45s cubic-bezier(.2,.65,.3,1)}
+  .work-card:hover .project-arrow svg,.page-project-card:hover .page-project-open svg{transform:translate(2px,-2px)}
+  .hero-scroll>span:last-child{transition:background .25s,border-color .25s,transform .4s}
+  .hero-scroll:hover>span:last-child{transform:translateY(3px)}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .motion-word-mask{overflow:visible}
+  .motion-word,.motion-char{transform:none!important;opacity:1!important;visibility:visible!important}
+}

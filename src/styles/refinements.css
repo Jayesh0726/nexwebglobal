@@ -1,0 +1,94 @@
+/* Reading sizes remain independent of the miniature concept interfaces. */
+.page-product-demo-section{scroll-margin-top:0}
+.desktop-nav a,.header-cta{font-size:13px}
+.button{font-size:14px}
+.text-link{font-size:13px}
+.hero-aside>p{font-size:14px}
+.hero-work-link{font-size:12px}
+.hero-location{font-size:11px}
+.hero-footnote{font-size:10px}
+.capability h2{font-size:22px}
+.capability p{font-size:13px;line-height:1.85}
+.about-home-right>p{font-size:15px;line-height:1.8}
+.section-heading-row>p,.section-heading-row>div>p{font-size:14px}
+.service-row>button{font-size:25px}
+.service-description>p{font-size:14px;line-height:1.8}
+.service-description>a{font-size:12px}
+.project-category{font-size:10px}
+.concept-note{font-size:11px}
+.product-description p{font-size:14px}
+.product-description li{font-size:12px}
+.product-description .text-link{font-size:12px}
+.process-step>strong{font-size:12px}
+.process-step>p{font-size:13px;line-height:1.8}
+.technology-layout>div>p:not(.eyebrow){font-size:14px}
+.tech-row p{font-size:12px}
+.why-layout>div>p{font-size:14px}
+.principles p{font-size:14px;line-height:1.8}
+.faq-layout>div>p:not(.eyebrow){font-size:13px}
+.faq-item button{font-size:14px}
+.faq-answer>p{font-size:14px;line-height:1.8}
+.cta-bottom>p{font-size:14px}
+.footer-brand p,.footer-main>div>p{font-size:13px}
+.footer-main>div>a:not(.brand){font-size:12px}
+.footer-main>div>h2{font-size:12px}
+.footer-bottom{font-size:11px}
+.dashboard.is-interactive .dashboard-menu>button{font-size:11px;min-height:35px}
+.dashboard.is-interactive .dashboard-menu-label{font-size:8px}
+.dashboard.is-interactive .dashboard-workspace{font-size:10px}
+.dashboard.is-interactive .dashboard-workspace small,.dashboard.is-interactive .dashboard-sidebar-bottom small{font-size:8px}
+.dashboard.is-interactive .dashboard-sidebar-bottom{font-size:10px}
+.dashboard.is-interactive .dashboard-topbar{font-size:11px}
+.dashboard.is-interactive .dashboard-demo{font-size:8px}
+.dashboard.is-interactive .dashboard-greeting p{font-size:8px}
+.dashboard.is-interactive .dashboard-greeting>div>span{font-size:10px}
+.dashboard.is-interactive .dashboard-greeting select{font-size:10px;max-width:115px}
+.dashboard.is-interactive .dashboard-metrics>div>span{font-size:10px}
+.dashboard.is-interactive .dashboard-metrics small{font-size:8px;white-space:normal}
+.dashboard.is-interactive .dashboard-panel-heading h4{font-size:12px}
+.dashboard.is-interactive .dashboard-panel-heading{font-size:10px}
+.dashboard.is-interactive .chart-legend{font-size:9px}
+.dashboard.is-interactive .chart-y-axis,.dashboard.is-interactive .chart-x-axis{font-size:8px}
+.dashboard.is-interactive .dashboard-goal>strong{font-size:11px}
+.dashboard.is-interactive .dashboard-goal>p{font-size:9px}
+.dashboard.is-interactive .dashboard-table-row{font-size:10px}
+.dashboard.is-interactive .dashboard-table-header,.dashboard.is-interactive .status-dot{font-size:8px}
+.dashboard.is-interactive .dashboard-panel-heading input{font-size:10px;min-height:30px;width:150px}
+.dashboard.is-interactive .dashboard-task-action{font-size:10px;min-height:32px}
+@media(max-width:1200px){.hero-aside>p{font-size:13px}.hero-actions .button{font-size:12px}.service-row>button{font-size:22px}.service-description>p{font-size:13px}}
+@media(max-width:1000px){.hero-aside>p{font-size:14px}.capability p{font-size:13px}.capability h2{font-size:21px}.about-home-right>p{font-size:13px}.service-row>button{font-size:19px}.service-description>p{font-size:12px}.technology-layout,.why-layout,.faq-layout{gap:40px}.principles p{font-size:12px}.process-step>p{font-size:12px}.tech-row p{font-size:11px}}
+@media(max-width:767px){.section-heading-row>p,.section-heading-row>div>p{font-size:13px}.about-home-right>p{font-size:14px}.service-row>button{font-size:24px}.service-description>p{font-size:14px}.product-description p{font-size:14px}.principles p{font-size:13px}.faq-answer>p{font-size:13px}.product-description>div:last-child{display:block}.product-description .text-link{margin-top:20px}}
+@media(max-width:600px){.hero-aside>p{font-size:13px;max-width:335px}.hero-work-link{font-size:11px}.hero-actions{gap:18px}.hero-actions .button{font-size:12px;gap:20px}.capability p{font-size:12px}.capability h2{font-size:18px}.about-home-right>p{font-size:14px}.section-heading-row>p,.section-heading-row>div>p{font-size:14px}.service-row>button{font-size:22px}.service-description>p{font-size:13px}.service-description>a{font-size:12px}.concept-note{font-size:10px}.project-category{font-size:9px}.process-step>p{font-size:13px}.process-step>strong{font-size:12px}.tech-row p{font-size:11px}.faq-item button{font-size:13px}.faq-answer>p{font-size:13px}.cta-bottom>p{font-size:11px}.cta-bottom>a{font-size:11px}.footer-bottom{font-size:10px}}
+@media(max-width:767px){
+  .product-dashboard-wrap>.dashboard.is-interactive{min-width:0}
+  .dashboard.is-interactive{flex-direction:column}
+  .dashboard.is-interactive .dashboard-sidebar{width:100%;padding:15px 14px 0;border-right:0;border-bottom:1px solid #353638}
+  .dashboard.is-interactive .dashboard-brand{font-size:21px;margin-bottom:14px}
+  .dashboard.is-interactive .dashboard-workspace,.dashboard.is-interactive .dashboard-menu-label,.dashboard.is-interactive .dashboard-sidebar-bottom{display:none}
+  .dashboard.is-interactive .dashboard-menu{display:flex;gap:3px;justify-content:space-between;padding-bottom:6px}
+  .dashboard.is-interactive .dashboard-menu>button{font-size:10px;gap:5px;justify-content:center;padding:8px 5px;margin:0;width:auto;min-width:0;flex:1;min-height:36px}
+  .dashboard.is-interactive .dashboard-menu>button>span{font-size:12px;width:12px}
+  .dashboard.is-interactive .dashboard-menu small{display:none}
+  .dashboard.is-interactive .dashboard-topbar{padding-inline:15px;height:45px;font-size:10px}
+  .dashboard.is-interactive .dashboard-content{padding:20px 15px}
+  .dashboard.is-interactive .dashboard-greeting{align-items:start;gap:12px;margin-bottom:20px}
+  .dashboard.is-interactive .dashboard-greeting h3{font-size:22px;line-height:1.15;margin-block:8px}
+  .dashboard.is-interactive .dashboard-greeting p{font-size:7px;letter-spacing:.6px}
+  .dashboard.is-interactive .dashboard-greeting>div>span{font-size:10px}
+  .dashboard.is-interactive .dashboard-greeting select{font-size:9px;padding:7px 5px;min-width:85px;margin-top:2px}
+  .dashboard.is-interactive .dashboard-metrics{grid-template-columns:1fr 1fr;gap:10px}
+  .dashboard.is-interactive .dashboard-metrics>div{padding:12px}
+  .dashboard.is-interactive .dashboard-metrics>div>span{font-size:9px}
+  .dashboard.is-interactive .dashboard-metrics strong{font-size:27px;letter-spacing:-1px}
+  .dashboard.is-interactive .dashboard-metrics .dashboard-accent-metric{grid-column:1/-1}
+  .dashboard.is-interactive .dashboard-accent-metric>strong{margin-block:8px 5px}
+  .dashboard.is-interactive .dashboard-chart-row{grid-template-columns:1fr}
+  .dashboard.is-interactive .dashboard-goal{display:none}
+  .dashboard.is-interactive .dashboard-chart,.dashboard.is-interactive .dashboard-table{padding:13px}
+  .dashboard.is-interactive .dashboard-panel-heading h4{font-size:11px}
+  .dashboard.is-interactive .dashboard-panel-heading input{font-size:9px;width:115px}
+  .dashboard.is-interactive .dashboard-table-header,.dashboard.is-interactive .dashboard-table-row{grid-template-columns:1.5fr 1fr .6fr;font-size:9px;gap:8px;line-height:1.5}
+  .dashboard.is-interactive .dashboard-table-header>span:nth-child(3),.dashboard.is-interactive .dashboard-table-row>span:nth-child(3){display:none}
+  .dashboard.is-interactive .dashboard-table-row>span:first-child i{display:none}
+  .dashboard.is-interactive .dashboard-task-action{font-size:10px;padding-block:10px;min-height:40px}
+}
