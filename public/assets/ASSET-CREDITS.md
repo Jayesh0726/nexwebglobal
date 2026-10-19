@@ -1,5 +1,12 @@
 # Asset credits
 
+## Original animated service illustrations
+
+- Seven original inline SVG illustrations in `src/components/services/ServiceMotionIcon.jsx`, animated with `src/styles/service-motion-icons.css`.
+- Created for Nexwebglobal on 19 October 2026: websites, web applications, mobile applications, SaaS, product design, AI automation, and cloud deployment.
+- The small looping line-illustration treatment was informed by the benefits section on [Battery Smart](https://www.batterysmart.in/). No source artwork or animation files were reused.
+- Charcoal outlines, warm offset fills, and orange accents use this site's existing visual palette. The illustrations remain static when reduced motion is requested.
+
 ## Original hero sculpture
 
 - Files: `images/hero/hero-main.webp` (1536 × 1024), `images/hero/hero-main-mobile.webp` (768 × 512).

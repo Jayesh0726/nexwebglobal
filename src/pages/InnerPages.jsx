@@ -4,6 +4,7 @@ import { Arrow, Button, SectionLabel } from '../components/ui'
 import ProjectVisual from '../components/portfolio/ProjectVisual'
 import Dashboard from '../components/products/Dashboard'
 import ContactForm from '../components/contact/ContactForm'
+import ServiceMotionIcon from '../components/services/ServiceMotionIcon.jsx'
 import { services } from '../data/services'
 import { projects } from '../data/projects'
 import { products } from '../data/products'
@@ -64,6 +65,7 @@ function ServicesPage() {
         {services.map((service) => (
           <a className="page-service-row" href={`/services/${service.slug}`} key={service.slug}>
             <span className="page-row-number">/{service.number}</span>
+            <ServiceMotionIcon service={service.slug} />
             <div className="page-service-name"><h2>{service.title}</h2><div className="page-tags">{service.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></div>
             <p>{service.description}</p><span className="page-service-arrow"><Arrow diagonal size={28} /></span>
           </a>
