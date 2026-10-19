@@ -92,8 +92,47 @@ export default function useSiteMotion(scope) {
       if (footerOrbit) {
         const previousPlayState = footerOrbit.style.getPropertyValue('--footer-orbit-play')
         const previousPriority = footerOrbit.style.getPropertyPriority('--footer-orbit-play')
+        const orbitLoops = []
+        const particlePositions = new Map()
+        const orbitPaths = []
+
+        footerOrbit.querySelectorAll('[data-footer-orbit-track]').forEach((track) => {
+          const path = track.querySelector('.footer-v2-orbit-path')
+          const length = path.getTotalLength()
+          const direction = Number(track.dataset.direction)
+          const phase = { value: Number(track.dataset.phase) }
+          const particles = Array.from(track.querySelectorAll('[data-footer-orbit-particle]'))
+          orbitPaths.push(path)
+          particles.forEach((particle) => particlePositions.set(particle, particle.getAttribute('transform')))
+          const positionParticles = () => particles.forEach((particle) => {
+            const trail = Number(particle.dataset.footerOrbitParticle)
+            const progress = ((phase.value - direction * trail * .014) % 1 + 1) % 1
+            const point = path.getPointAtLength(progress * length)
+            particle.setAttribute('transform', `translate(${point.x} ${point.y})`)
+          })
+          positionParticles()
+          orbitLoops.push(gsap.to(phase, {
+            value: phase.value + direction,
+            duration: Number(track.dataset.duration),
+            repeat: -1,
+            ease: 'none',
+            paused: true,
+            onUpdate: positionParticles,
+          }))
+        })
+        const orbitDraw = gsap.fromTo(orbitPaths,
+          { strokeDasharray: (_, path) => path.getTotalLength(), strokeDashoffset: (_, path) => path.getTotalLength() },
+          { strokeDashoffset: 0, duration: 1.5, stagger: .16, ease: 'power2.out', paused: true },
+        )
+
         let visible = false
-        const updateFooterOrbit = () => footerOrbit.style.setProperty('--footer-orbit-play', visible && !document.hidden && footerOrbit.getClientRects().length ? 'running' : 'paused')
+        const updateFooterOrbit = () => {
+          const playing = Boolean(visible && !document.hidden && footerOrbit.getClientRects().length)
+          footerOrbit.style.setProperty('--footer-orbit-play', playing ? 'running' : 'paused')
+          orbitLoops.forEach((loop) => { if (playing) loop.resume(); else loop.pause() })
+          if (playing) orbitDraw.resume()
+          else orbitDraw.pause()
+        }
         footerOrbit.style.setProperty('--footer-orbit-play', 'paused')
         ScrollTrigger.create({
           trigger: footerOrbit,
@@ -105,6 +144,9 @@ export default function useSiteMotion(scope) {
         document.addEventListener('visibilitychange', updateFooterOrbit)
         cleanups.push(() => {
           document.removeEventListener('visibilitychange', updateFooterOrbit)
+          orbitLoops.forEach((loop) => loop.kill())
+          orbitDraw.kill()
+          particlePositions.forEach((position, particle) => particle.setAttribute('transform', position))
           if (previousPlayState) footerOrbit.style.setProperty('--footer-orbit-play', previousPlayState, previousPriority)
           else footerOrbit.style.removeProperty('--footer-orbit-play')
         })

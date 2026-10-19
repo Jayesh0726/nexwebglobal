@@ -1,4 +1,5 @@
 import { Arrow, Logo } from '../ui/index.jsx'
+import FooterOrbit from './FooterOrbit.jsx'
 import '../../styles/footer.css'
 
 const exploreLinks = [
@@ -41,12 +42,7 @@ export default function Footer() {
           </a>
         </div>
         <div className="footer-v2-aside" data-footer-reveal>
-          <div className="footer-v2-orbit" aria-hidden="true">
-            <span className="footer-v2-orbit-ring" />
-            <span className="footer-v2-orbit-ring" />
-            <span className="footer-v2-orbit-ring" />
-            <span className="footer-v2-orbit-center">✳</span>
-          </div>
+          <FooterOrbit />
           <p>Ambitious ideas. Thoughtful design.<br />A little momentum goes a long way.</p>
         </div>
       </div>
